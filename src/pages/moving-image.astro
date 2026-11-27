@@ -5,13 +5,12 @@ import GridCard from '../components/GridCard.astro';
 import SwitchPill from '../components/SwitchPill.astro';
 import GridReveal from '../components/GridReveal.astro';
 import grid from '../data/grid-moving-image.json';
-import { DEFAULT_DESCRIPTION } from '../lib/site.js';
 import '../styles/grid.css';
 
 const projects = await getCollection('projects');
 const bySlug = Object.fromEntries(projects.map((p) => [p.id, p.data]));
 ---
-<Base title="Moving Image — Vlad Woodham-Smith" description={DEFAULT_DESCRIPTION} path="moving-image"
+<Base title="Moving Image — Vlad Woodham-Smith" description="Music videos, commercials and live films shot by Vlad Woodham-Smith for Sam Smith, Audemars Piguet, Jordan Rakei, Sienna Spiro, Sonny Fodera and more." path="moving-image"
       ogImage="images/og/sam-smith.jpg" active="moving-image">
   <h1 class="sr-only">Moving image — music videos, commercials &amp; films shot by Vlad Woodham-Smith</h1>
   <div class="projects">

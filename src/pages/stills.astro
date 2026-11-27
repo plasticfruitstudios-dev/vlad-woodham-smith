@@ -5,13 +5,12 @@ import GridCard from '../components/GridCard.astro';
 import SwitchPill from '../components/SwitchPill.astro';
 import StillsGridReveal from '../components/StillsGridReveal.astro';
 import grid from '../data/grid-stills.json';
-import { DEFAULT_DESCRIPTION } from '../lib/site.js';
 import '../styles/stills-grid.css';
 
 const projects = await getCollection('projects');
 const bySlug = Object.fromEntries(projects.map((p) => [p.id, p.data]));
 ---
-<Base title="Stills — Vlad Woodham-Smith" description={DEFAULT_DESCRIPTION} path="stills"
+<Base title="Stills — Vlad Woodham-Smith" description="Stills by Vlad Woodham-Smith and Plastic Fruit Studios: album artwork, press shoots and editorials for Ally Salort, Piri, Cat Burns, Jade and more." path="stills"
       ogImage="stills/web/ally-salort_cover-large.jpg" active="stills">
   <h1 class="sr-only">Stills — Vlad Woodham-Smith</h1>
   <div class="projects">

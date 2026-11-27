@@ -7,7 +7,7 @@ export const PFS = { name: 'Plastic Fruit Studios', url: 'https://plasticfruit.c
 export const abs = (path) => `${SITE}/${path}`;
 
 /** meta description shared by the section pages and most project pages */
-export const DEFAULT_DESCRIPTION = 'Vlad Woodham-Smith is a cinematographer based in London, working across music videos, commercials and photography. Work for Sam Smith, Audemars Piguet, Jordan Rakei, Jade, Gorgon City and more.';
+export const DEFAULT_DESCRIPTION = 'Vlad Woodham-Smith is a London cinematographer working across music videos, commercials and photography, for Sam Smith, Audemars Piguet, Jordan Rakei and more.';
 
 /** JSON-LD for the home and info pages */
 export const PERSON = {
